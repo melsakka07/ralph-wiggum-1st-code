@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker - Build Better Habits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎯 Habit Tracker</h1>
+      <p class="subtitle">Build better habits, one day at a time</p>
+    </header>
+
+    <!-- Add Habit Form -->
+    <div class="add-habit-section">
+      <form id="addHabitForm" class="add-habit-form">
+        <input
+          type="text"
+          id="habitName"
+          placeholder="Enter a new habit..."
+          required
+          maxlength="50"
+        >
+        <select id="habitColor">
+          <option value="#4F46E5">💜 Purple</option>
+          <option value="#10B981">💚 Green</option>
+          <option value="#F59E0B">🧡 Orange</option>
+          <option value="#EF4444">❤️ Red</option>
+          <option value="#3B82F6">💙 Blue</option>
+          <option value="#8B5CF6">🔮 Violet</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Add Habit</button>
+      </form>
+    </div>
+
+    <!-- Habits List -->
+    <div id="habitsList" class="habits-list">
+      <div class="empty-state">
+        <p>No habits yet. Start by adding your first habit above!</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
